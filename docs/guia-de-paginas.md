@@ -50,6 +50,7 @@ Troque o que está em `MAIÚSCULAS`. No menu, coloque `aria-current="page"` no l
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
   <title>TÍTULO DA PÁGINA | Maré Alta Logística</title>
   <meta name="description" content="DESCRIÇÃO ÚNICA DA PÁGINA.">
   <link rel="canonical" href="https://leonardosouza.dev/mare-alta-logistica/ARQUIVO.html">

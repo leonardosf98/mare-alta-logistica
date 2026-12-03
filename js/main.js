@@ -1,5 +1,3 @@
-document.documentElement.classList.add("js");
-
 function initMenu() {
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.getElementById("menu-principal");
