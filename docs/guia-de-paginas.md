@@ -30,7 +30,7 @@ Depois abra um Pull Request para a `main`, cite a sua Issue (`Closes #N`), descr
 
 - Use apenas `css/style.css` e `js/main.js`. Se precisar de estilo ou script específico, crie `css/NOME.css` ou `js/NOME.js` em vez de mexer nos arquivos compartilhados sem combinar com a equipe.
 - Caminhos **sempre relativos** (`css/style.css`, `assets/img/...`). Nunca comece com `/`: no GitHub Pages o site fica em `/mare-alta-logistica/`.
-- URLs absolutas só em `canonical`, `og:url`, `og:image`, `twitter:image` e no JSON-LD, sempre com `https://leonardosf98.github.io/mare-alta-logistica/`.
+- URLs absolutas só em `canonical`, `og:url`, `og:image`, `twitter:image` e no JSON-LD, sempre com `https://leonardosouza.dev/mare-alta-logistica/`.
 - `title` e `meta description` próprios. Não copie os da Home.
 - Um único `h1`. Os `h2`/`h3` seguem a ordem, sem pular níveis.
 - Imagens em `.webp`, com nome descritivo, `width`, `height` e `alt`. Use `alt=""` para imagens decorativas e `loading="lazy"` nas que ficam fora da primeira tela.
@@ -53,15 +53,15 @@ Troque o que está em `MAIÚSCULAS`. No menu, coloque `aria-current="page"` no l
   <script>document.documentElement.classList.add("js")</script>
   <title>TÍTULO DA PÁGINA | Maré Alta Logística</title>
   <meta name="description" content="DESCRIÇÃO ÚNICA DA PÁGINA.">
-  <link rel="canonical" href="https://leonardosf98.github.io/mare-alta-logistica/ARQUIVO.html">
+  <link rel="canonical" href="https://leonardosouza.dev/mare-alta-logistica/ARQUIVO.html">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Maré Alta Logística">
   <meta property="og:title" content="TÍTULO CURTO | Maré Alta Logística">
   <meta property="og:description" content="DESCRIÇÃO PARA COMPARTILHAMENTO.">
-  <meta property="og:url" content="https://leonardosf98.github.io/mare-alta-logistica/ARQUIVO.html">
-  <meta property="og:image" content="https://leonardosf98.github.io/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
+  <meta property="og:url" content="https://leonardosouza.dev/mare-alta-logistica/ARQUIVO.html">
+  <meta property="og:image" content="https://leonardosouza.dev/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Card da Maré Alta Logística com o logotipo e o texto Armazenagem, transporte e desembaraço aduaneiro na Baixada Santista">
@@ -69,7 +69,7 @@ Troque o que está em `MAIÚSCULAS`. No menu, coloque `aria-current="page"` no l
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TÍTULO CURTO | Maré Alta Logística">
   <meta name="twitter:description" content="DESCRIÇÃO PARA COMPARTILHAMENTO.">
-  <meta name="twitter:image" content="https://leonardosf98.github.io/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
+  <meta name="twitter:image" content="https://leonardosouza.dev/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
   <meta name="twitter:image:alt" content="Card da Maré Alta Logística com o logotipo e o texto Armazenagem, transporte e desembaraço aduaneiro na Baixada Santista">
 
   <meta name="theme-color" content="#0b2545">
@@ -88,7 +88,7 @@ Troque o que está em `MAIÚSCULAS`. No menu, coloque `aria-current="page"` no l
         "@type": "ListItem",
         "position": 1,
         "name": "Início",
-        "item": "https://leonardosf98.github.io/mare-alta-logistica/"
+        "item": "https://leonardosouza.dev/mare-alta-logistica/"
       },
       {
         "@type": "ListItem",
