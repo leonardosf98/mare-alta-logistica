@@ -24,7 +24,7 @@ O site apresenta os serviços da Maré Alta Logística (armazenagem, transporte 
 | Guilherme Oliveira Ferreira ([@GuilhermeOliveirx](https://github.com/GuilhermeOliveirx)) | Desenvolvedor | Serviços (`servicos.html`) | `feature/pagina-servicos` |
 | Henrique Mendes ([@hennixfer99](https://github.com/hennixfer99)) | Desenvolvedor | Soluções por Perfil (`solucoes-por-perfil.html`) | `feature/pagina-solucoes-por-perfil` |
 | Ricardo Panighel ([@ricardopanighel](https://github.com/ricardopanighel)) | Desenvolvedor | Unidades (`unidades.html`) | `feature/pagina-unidades` |
-| Lucas Fagundes | Desenvolvedor | Ajuda e Contato (`ajuda-e-contato.html`) | `feature/pagina-ajuda-e-contato` |
+| Lucas Fagundes ([@LucasSdevi](https://github.com/LucasSdevi)) | Desenvolvedor | Ajuda e Contato (`ajuda-e-contato.html`) | `feature/pagina-ajuda-e-contato` |
 
 Integrantes da equipe: Leonardo Souza, Guilherme Oliveira Ferreira, Henrique Mendes, Ricardo Panighel e Lucas Fagundes.
 Cliente da arquitetura: Murilo Pereira e Oliveira.
