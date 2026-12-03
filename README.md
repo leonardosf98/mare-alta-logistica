@@ -49,11 +49,11 @@ HTML5, CSS3 e JavaScript puro. Sem frameworks, sem backend.
 
 | Página (nível) | Responsável | URL publicada | SEO/Schema aplicados |
 |---|---|---|---|
-| Página Inicial (1º) | Leonardo Souza | https://leonardosouza.dev/mare-alta-logistica/ | `Organization`, `WebSite`, OG/Twitter |
-| Serviços (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/servicos.html | `BreadcrumbList`, `Service` |
-| Soluções por Perfil (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html | `BreadcrumbList`, `WebPage` |
-| Unidades (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/unidades.html | `BreadcrumbList`, `ItemList` |
-| Ajuda e Contato (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/ajuda-e-contato.html | `BreadcrumbList`, `FAQPage` |
+| Página Inicial (1º) | Leonardo Souza | https://leonardosf98.github.io/mare-alta-logistica/ | `Organization`, `WebSite`, OG/Twitter |
+| Serviços (2º) | A definir | https://leonardosf98.github.io/mare-alta-logistica/servicos.html | `BreadcrumbList`, `Service` |
+| Soluções por Perfil (2º) | A definir | https://leonardosf98.github.io/mare-alta-logistica/solucoes-por-perfil.html | `BreadcrumbList`, `WebPage` |
+| Unidades (2º) | A definir | https://leonardosf98.github.io/mare-alta-logistica/unidades.html | `BreadcrumbList`, `ItemList` |
+| Ajuda e Contato (2º) | A definir | https://leonardosf98.github.io/mare-alta-logistica/ajuda-e-contato.html | `BreadcrumbList`, `FAQPage` |
 
 ## Páginas do Whimsical não incluídas nesta atividade
 
@@ -81,13 +81,11 @@ _A preencher conforme as páginas forem integradas._
 
 ### Sobre o `robots.txt`
 
-O arquivo `robots.txt` está no repositório apenas como exemplo didático. No GitHub Pages de projeto o site fica em `/mare-alta-logistica/`, e os buscadores só leem o `robots.txt` da raiz do domínio (`leonardosouza.dev/robots.txt`). Por isso, ele não controla o rastreamento deste site.
+O arquivo `robots.txt` está no repositório apenas como exemplo didático. No GitHub Pages de projeto o site fica em `/mare-alta-logistica/`, e os buscadores só leem o `robots.txt` da raiz do domínio (`leonardosf98.github.io/robots.txt`). Por isso, ele não controla o rastreamento deste site.
 
 ## Link de demonstração
 
-[Visualizar no GitHub Pages](https://leonardosouza.dev/mare-alta-logistica/)
-
-O GitHub Pages desta conta usa domínio próprio: o endereço `https://leonardosf98.github.io/mare-alta-logistica/` redireciona para `https://leonardosouza.dev/mare-alta-logistica/`. Por isso as URLs canônicas, o Open Graph e o sitemap usam o domínio próprio.
+[Visualizar no GitHub Pages](https://leonardosf98.github.io/mare-alta-logistica/)
 
 ## Repositório
 

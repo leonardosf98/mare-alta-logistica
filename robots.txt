@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leonardosouza.dev/mare-alta-logistica/sitemap.xml
+Sitemap: https://leonardosf98.github.io/mare-alta-logistica/sitemap.xml
