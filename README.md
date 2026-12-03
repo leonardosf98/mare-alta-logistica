@@ -20,11 +20,11 @@ O site apresenta os serviços da Maré Alta Logística (armazenagem, transporte 
 
 | Integrante | Função | Página/feature | Branch/PR |
 |---|---|---|---|
-| Leonardo Souza | Gerente + desenvolvedor | Home (`index.html`) | `feature/pagina-home` |
-| A definir | Desenvolvedor | Serviços (`servicos.html`) | `feature/pagina-servicos` |
-| A definir | Desenvolvedor | Soluções por Perfil (`solucoes-por-perfil.html`) | `feature/pagina-solucoes-por-perfil` |
-| A definir | Desenvolvedor | Unidades (`unidades.html`) | `feature/pagina-unidades` |
-| A definir | Desenvolvedor | Ajuda e Contato (`ajuda-e-contato.html`) | `feature/pagina-ajuda-e-contato` |
+| Leonardo Souza ([@leonardosf98](https://github.com/leonardosf98)) | Gerente + desenvolvedor | Home (`index.html`) | [`feature/pagina-home` · PR #7](https://github.com/leonardosf98/mare-alta-logistica/pull/7) |
+| Guilherme Oliveira Ferreira ([@GuilhermeOliveirx](https://github.com/GuilhermeOliveirx)) | Desenvolvedor | Serviços (`servicos.html`) | `feature/pagina-servicos` |
+| Henrique Mendes ([@hennixfer99](https://github.com/hennixfer99)) | Desenvolvedor | Soluções por Perfil (`solucoes-por-perfil.html`) | `feature/pagina-solucoes-por-perfil` |
+| Ricardo Panighel ([@ricardopanighel](https://github.com/ricardopanighel)) | Desenvolvedor | Unidades (`unidades.html`) | `feature/pagina-unidades` |
+| Lucas Fagundes | Desenvolvedor | Ajuda e Contato (`ajuda-e-contato.html`) | `feature/pagina-ajuda-e-contato` |
 
 Integrantes da equipe: Leonardo Souza, Guilherme Oliveira Ferreira, Henrique Mendes, Ricardo Panighel e Lucas Fagundes.
 Cliente da arquitetura: Murilo Pereira e Oliveira.
@@ -50,10 +50,10 @@ HTML5, CSS3 e JavaScript puro. Sem frameworks, sem backend.
 | Página (nível) | Responsável | URL publicada | SEO/Schema aplicados |
 |---|---|---|---|
 | Página Inicial (1º) | Leonardo Souza | https://leonardosouza.dev/mare-alta-logistica/ | `Organization`, `WebSite`, OG/Twitter |
-| Serviços (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/servicos.html | `BreadcrumbList`, `Service` |
-| Soluções por Perfil (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html | `BreadcrumbList`, `WebPage` |
-| Unidades (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/unidades.html | `BreadcrumbList`, `ItemList` |
-| Ajuda e Contato (2º) | A definir | https://leonardosouza.dev/mare-alta-logistica/ajuda-e-contato.html | `BreadcrumbList`, `FAQPage` |
+| Serviços (2º) | Guilherme Oliveira Ferreira | https://leonardosouza.dev/mare-alta-logistica/servicos.html | `BreadcrumbList`, `Service` |
+| Soluções por Perfil (2º) | Henrique Mendes | https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html | `BreadcrumbList`, `WebPage` |
+| Unidades (2º) | Ricardo Panighel | https://leonardosouza.dev/mare-alta-logistica/unidades.html | `BreadcrumbList`, `ItemList` |
+| Ajuda e Contato (2º) | Lucas Fagundes | https://leonardosouza.dev/mare-alta-logistica/ajuda-e-contato.html | `BreadcrumbList`, `FAQPage` |
 
 ## Páginas do Whimsical não incluídas nesta atividade
 
