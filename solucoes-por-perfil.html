@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Soluções por Perfil: importadores, exportadores e mais | Maré Alta Logística</title>
+  <meta name="description" content="Veja quais serviços da Maré Alta Logística atendem importadores, exportadores, transportadoras e fornecedores que operam pelo porto de Santos.">
+  <link rel="canonical" href="https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Maré Alta Logística">
+  <meta property="og:title" content="Soluções por Perfil | Maré Alta Logística">
+  <meta property="og:description" content="Importador, exportador, transportadora ou fornecedor: encontre os serviços de logística portuária indicados para o seu papel na cadeia.">
+  <meta property="og:url" content="https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html">
+  <meta property="og:image" content="https://leonardosouza.dev/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Card da Maré Alta Logística com o logotipo e o texto Armazenagem, transporte e desembaraço aduaneiro na Baixada Santista">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Soluções por Perfil | Maré Alta Logística">
+  <meta name="twitter:description" content="Importador, exportador, transportadora ou fornecedor: encontre os serviços indicados para o seu papel na cadeia logística.">
+  <meta name="twitter:image" content="https://leonardosouza.dev/mare-alta-logistica/assets/img/card-compartilhamento-mare-alta.jpg">
+  <meta name="twitter:image:alt" content="Card da Maré Alta Logística com o logotipo e o texto Armazenagem, transporte e desembaraço aduaneiro na Baixada Santista">
+
+  <meta name="theme-color" content="#0b2545">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .perfis {
+      margin-top: 32px;
+    }
+
+    .perfis-lista {
+      list-style: none;
+      margin: 0 0 24px;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 8px;
+    }
+
+    .perfis-aba {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 10px 16px;
+      border: 2px solid var(--sea);
+      border-radius: var(--radius);
+      background: var(--white);
+      color: var(--sea);
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .perfis-aba:hover {
+      background: var(--sea-light);
+      color: var(--navy);
+    }
+
+    .perfis-aba[aria-selected="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--white);
+    }
+
+    .perfil-painel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+      padding: clamp(20px, 4vw, 36px);
+      margin-bottom: 24px;
+      scroll-margin-top: 96px;
+    }
+
+    .js .perfil-painel {
+      margin-bottom: 0;
+    }
+
+    .perfil-painel[hidden] {
+      display: none;
+    }
+
+    .perfil-painel:focus-visible {
+      outline-offset: 4px;
+    }
+
+    .perfil-painel .tag {
+      margin-bottom: 12px;
+    }
+
+    .perfil-painel h3 {
+      margin-top: 1.4em;
+    }
+
+    .perfil-servicos,
+    .perfil-passos {
+      margin: 0 0 1.2em;
+      padding-left: 1.3em;
+    }
+
+    .perfil-servicos li,
+    .perfil-passos li {
+      margin-bottom: 0.6em;
+    }
+
+    .perfil-figura {
+      margin: 0 0 1.2em;
+      max-width: 560px;
+    }
+
+    .perfil-figura img {
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+    }
+
+    .perfil-figura figcaption {
+      margin-top: 8px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .perfil-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .perfis-ajuda {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .perfis-ajuda > div {
+      max-width: 640px;
+    }
+
+    .perfis-ajuda p {
+      margin: 0;
+    }
+
+    @media (max-width: 480px) {
+      .perfis-lista {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .perfis-aba {
+        padding: 10px 8px;
+        font-size: 0.95rem;
+      }
+
+      .perfil-links {
+        flex-direction: column;
+      }
+    }
+  </style>
+  <script src="js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://leonardosouza.dev/mare-alta-logistica/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Soluções por Perfil"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html#pagina",
+        "url": "https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html",
+        "name": "Soluções por Perfil",
+        "description": "Serviços da Maré Alta Logística indicados para importadores, exportadores, transportadoras e fornecedores que operam pelo porto de Santos.",
+        "inLanguage": "pt-BR",
+        "isPartOf": { "@id": "https://leonardosouza.dev/mare-alta-logistica/#site" },
+        "breadcrumb": { "@id": "https://leonardosouza.dev/mare-alta-logistica/solucoes-por-perfil.html#breadcrumb" },
+        "audience": [
+          {
+            "@type": "BusinessAudience",
+            "audienceType": "Importadores",
+            "description": "Empresas que trazem mercadorias do exterior pelo porto de Santos e precisam de armazenagem, transporte e desembaraço de importação."
+          },
+          {
+            "@type": "BusinessAudience",
+            "audienceType": "Exportadores",
+            "description": "Empresas que enviam mercadorias ao exterior e precisam de coleta, armazenagem até o embarque e desembaraço de exportação."
+          },
+          {
+            "@type": "BusinessAudience",
+            "audienceType": "Transportadoras",
+            "description": "Transportadoras que entregam ou retiram cargas nas unidades da Baixada Santista."
+          },
+          {
+            "@type": "BusinessAudience",
+            "audienceType": "Fornecedores",
+            "description": "Empresas que querem prestar serviços ou fornecer produtos para a operação logística."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-mare-alta.svg" alt="" width="40" height="40">
+        <span>Maré Alta Logística</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="solucoes-por-perfil.html" aria-current="page">Soluções por Perfil</a></li>
+          <li><a href="unidades.html">Unidades</a></li>
+          <li><a href="ajuda-e-contato.html">Ajuda e Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Caminho de navegação">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Início</a></li>
+        <li aria-current="page">Soluções por Perfil</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="section" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <h1 id="titulo-pagina">Soluções por Perfil</h1>
+        <p class="section-intro">Cada cliente chega ao porto de Santos com uma necessidade diferente. Escolha o seu papel na cadeia logística para ver os serviços da Maré Alta Logística que mais combinam com a sua operação.</p>
+
+        <div class="perfis" data-perfis>
+          <nav class="perfis-nav" aria-label="Perfis de cliente">
+            <ul class="perfis-lista" data-perfis-lista>
+              <li><a class="perfis-aba" href="#para-importadores" id="aba-importadores">Para Importadores</a></li>
+              <li><a class="perfis-aba" href="#para-exportadores" id="aba-exportadores">Para Exportadores</a></li>
+              <li><a class="perfis-aba" href="#para-transportadoras" id="aba-transportadoras">Para Transportadoras</a></li>
+              <li><a class="perfis-aba" href="#para-fornecedores" id="aba-fornecedores">Para Fornecedores</a></li>
+            </ul>
+          </nav>
+
+          <section class="perfil-painel" id="para-importadores" aria-labelledby="titulo-importadores" data-perfil-painel>
+            <span class="tag">Perfil</span>
+            <h2 id="titulo-importadores">Para Importadores</h2>
+            <p>Para quem traz mercadorias do exterior, a carga precisa sair do terminal, passar pela aduana e chegar ao destino sem ficar parada. A Maré Alta Logística acompanha esse caminho do contêiner desembarcado até a entrega.</p>
+            <h3>Serviços indicados</h3>
+            <ul class="perfil-servicos">
+              <li><strong>Desembaraço Aduaneiro de Importação:</strong> acompanhamento da documentação e das etapas de liberação da carga na alfândega.</li>
+              <li><strong>Armazenagem:</strong> carga seca ou armazenagem refrigerada (reefer) para produtos que precisam de temperatura controlada.</li>
+              <li><strong>Transporte Rodoviário de Contêineres:</strong> retirada no porto e entrega no seu armazém ou no do seu cliente.</li>
+              <li><strong>Consultoria em Comércio Exterior:</strong> apoio para planejar a importação antes de a carga embarcar na origem.</li>
+            </ul>
+            <p class="perfil-links">
+              <a href="servicos.html">Ver os serviços de desembaraço, armazenagem e transporte</a>
+              <a href="ajuda-e-contato.html">Tirar dúvidas sobre importação</a>
+            </p>
+          </section>
+
+          <section class="perfil-painel" id="para-exportadores" aria-labelledby="titulo-exportadores" data-perfil-painel>
+            <span class="tag">Perfil</span>
+            <h2 id="titulo-exportadores">Para Exportadores</h2>
+            <p>Na exportação, o desafio é levar a mercadoria até o porto no momento certo, com os documentos em ordem para o embarque. A Maré Alta Logística cuida da coleta, guarda a carga enquanto o navio não chega e acompanha a liberação.</p>
+            <h3>Serviços indicados</h3>
+            <ul class="perfil-servicos">
+              <li><strong>Transporte Rodoviário:</strong> coleta da carga na sua fábrica, em contêiner ou como carga fracionada para volumes menores.</li>
+              <li><strong>Armazenagem até o embarque:</strong> carga seca ou refrigerada guardada perto do porto até a janela de embarque.</li>
+              <li><strong>Desembaraço Aduaneiro de Exportação:</strong> acompanhamento das etapas de liberação para que a carga siga para o navio.</li>
+              <li><strong>Consultoria em Comércio Exterior:</strong> apoio para organizar prazos e documentos da exportação.</li>
+            </ul>
+            <p class="perfil-links">
+              <a href="servicos.html">Ver os serviços de transporte, armazenagem e desembaraço</a>
+              <a href="ajuda-e-contato.html">Tirar dúvidas sobre exportação</a>
+            </p>
+          </section>
+
+          <section class="perfil-painel" id="para-transportadoras" aria-labelledby="titulo-transportadoras" data-perfil-painel>
+            <span class="tag">Perfil</span>
+            <h2 id="titulo-transportadoras">Para Transportadoras</h2>
+            <p>Transportadoras parceiras entregam e retiram cargas nas unidades da Maré Alta Logística. Para evitar fila e espera no portão, cada entrega ou retirada é combinada antes com a unidade de destino.</p>
+            <h3>Como funciona</h3>
+            <ul class="perfil-servicos">
+              <li><strong>Agendamento de entrega ou retirada:</strong> você escolhe a data e a unidade e recebe um comprovante do agendamento.</li>
+              <li><strong>Unidades na Baixada Santista:</strong> Unidade Santos, Unidade Guarujá e Unidade Cubatão, todas perto do porto.</li>
+              <li><strong>Transporte de contêineres e carga fracionada:</strong> a Maré Alta Logística também contrata transportadoras parceiras para atender os próprios clientes.</li>
+            </ul>
+            <figure class="perfil-figura">
+              <img
+                src="assets/img/mapa-unidades-baixada-santista.webp"
+                width="800" height="520"
+                loading="lazy" decoding="async"
+                alt="Mapa esquemático da Baixada Santista com as unidades de Cubatão, Santos e Guarujá marcadas ao redor do estuário">
+              <figcaption>Ilustração fora de escala, apenas para localizar as unidades.</figcaption>
+            </figure>
+            <p class="perfil-links">
+              <a href="unidades.html">Ver as unidades e o mapa</a>
+              <a href="ajuda-e-contato.html">Falar com a equipe sobre agendamentos</a>
+            </p>
+          </section>
+
+          <section class="perfil-painel" id="para-fornecedores" aria-labelledby="titulo-fornecedores" data-perfil-painel>
+            <span class="tag">Perfil</span>
+            <h2 id="titulo-fornecedores">Para Fornecedores</h2>
+            <p>A operação logística depende de muitos parceiros: transportadoras, prestadores de manutenção, fornecedores de embalagens e de equipamentos. Se a sua empresa quer atender a Maré Alta Logística, este é o ponto de partida.</p>
+            <h3>Como se tornar fornecedor</h3>
+            <ol class="perfil-passos">
+              <li><strong>Cadastro de fornecedor:</strong> você informa os dados da empresa e o tipo de produto ou serviço oferecido.</li>
+              <li><strong>Acompanhamento da solicitação:</strong> depois do envio, o andamento do cadastro pode ser consultado pelo número da solicitação.</li>
+              <li><strong>Contato da equipe:</strong> quando o perfil combina com a necessidade da operação, a equipe entra em contato.</li>
+            </ol>
+            <p class="perfil-links">
+              <a href="ajuda-e-contato.html">Falar com a equipe sobre fornecimento</a>
+              <a href="servicos.html">Conhecer a operação da Maré Alta Logística</a>
+            </p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="titulo-duvida">
+      <div class="container perfis-ajuda">
+        <div>
+          <h2 id="titulo-duvida">Não encontrou o seu perfil?</h2>
+          <p>Se a sua empresa não se encaixa em nenhum desses perfis, ou atua em mais de um, conte o que você precisa e a equipe indica o caminho.</p>
+        </div>
+        <a class="btn btn--primary" href="ajuda-e-contato.html">Ir para Ajuda e Contato</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Maré Alta Logística</h2>
+          <p>Armazenagem, transporte rodoviário, desembaraço aduaneiro e consultoria logística na Baixada Santista.</p>
+        </div>
+        <nav aria-label="Navegação do rodapé">
+          <h2>Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="solucoes-por-perfil.html">Soluções por Perfil</a></li>
+            <li><a href="unidades.html">Unidades</a></li>
+            <li><a href="ajuda-e-contato.html">Ajuda e Contato</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Sobre este site</h2>
+          <p>Projeto acadêmico da disciplina Projeto de Encontrabilidade. A Maré Alta Logística é uma empresa fictícia.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span data-ano-atual>2026</span> Maré Alta Logística · Projeto acadêmico</p>
+    </div>
+  </footer>
+
+  <script>
+    function initPerfis() {
+      const container = document.querySelector("[data-perfis]");
+      if (!container) return;
+
+      const lista = container.querySelector("[data-perfis-lista]");
+      const abas = Array.from(lista.querySelectorAll(".perfis-aba"));
+      const paineis = abas.map((aba) => document.getElementById(aba.hash.slice(1)));
+      if (paineis.some((painel) => !painel)) return;
+
+      lista.setAttribute("role", "tablist");
+      lista.setAttribute("aria-label", "Perfis de cliente");
+      lista.querySelectorAll("li").forEach((item) => item.setAttribute("role", "presentation"));
+
+      abas.forEach((aba, i) => {
+        aba.setAttribute("role", "tab");
+        aba.setAttribute("aria-controls", paineis[i].id);
+        paineis[i].setAttribute("role", "tabpanel");
+        paineis[i].setAttribute("aria-labelledby", aba.id);
+        paineis[i].setAttribute("tabindex", "0");
+      });
+
+      const selecionar = (indice, focar) => {
+        abas.forEach((aba, i) => {
+          const ativa = i === indice;
+          aba.setAttribute("aria-selected", String(ativa));
+          aba.setAttribute("tabindex", ativa ? "0" : "-1");
+          paineis[i].hidden = !ativa;
+        });
+        if (focar) abas[indice].focus();
+      };
+
+      abas.forEach((aba, i) => {
+        aba.addEventListener("click", (event) => {
+          event.preventDefault();
+          selecionar(i, false);
+          history.replaceState(null, "", aba.hash);
+        });
+
+        aba.addEventListener("keydown", (event) => {
+          const ultimo = abas.length - 1;
+          let alvo = null;
+          if (event.key === "ArrowRight" || event.key === "ArrowDown") alvo = i === ultimo ? 0 : i + 1;
+          if (event.key === "ArrowLeft" || event.key === "ArrowUp") alvo = i === 0 ? ultimo : i - 1;
+          if (event.key === "Home") alvo = 0;
+          if (event.key === "End") alvo = ultimo;
+          if (alvo === null) return;
+          event.preventDefault();
+          selecionar(alvo, true);
+          history.replaceState(null, "", abas[alvo].hash);
+        });
+      });
+
+      const inicial = abas.findIndex((aba) => aba.hash === window.location.hash);
+      selecionar(inicial >= 0 ? inicial : 0, false);
+    }
+
+    initPerfis();
+  </script>
+</body>
+</html>
