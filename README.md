@@ -14,7 +14,7 @@ O site apresenta os serviços da Maré Alta Logística (armazenagem, transporte 
 
 ## Protótipos e Mockups (Figma)
 
-[Visualizar mockups no Figma](FIGMA_LINK_A_PREENCHER)
+[Visualizar mockups no Figma](https://www.figma.com/design/fxJXnlbAr0U6MsyAgSlGS7)
 
 ## Equipe e responsabilidades
 
