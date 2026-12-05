@@ -1,0 +1,105 @@
+.services-intro {
+  padding-bottom: 32px;
+}
+
+.services-index ul {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.services-index a {
+  font-weight: 600;
+}
+
+.js .services-index {
+  display: none;
+}
+
+.service-filter {
+  display: none;
+  margin-top: 28px;
+}
+
+.js .service-filter {
+  display: block;
+}
+
+.service-filter-label {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.service-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  font: inherit;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid var(--sea);
+  background: var(--white);
+  color: var(--sea);
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background: var(--sea-light);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--sea);
+  color: var(--white);
+}
+
+.filter-btn[aria-pressed="true"]::before {
+  content: "✓ ";
+}
+
+.service-category {
+  padding-block: clamp(40px, 6vw, 64px);
+  scroll-margin-top: 80px;
+}
+
+.service-category[hidden] {
+  display: none;
+}
+
+.service-category-head {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  max-width: 760px;
+}
+
+.service-category-head .card-icon {
+  flex: none;
+  margin: 4px 0 0;
+}
+
+.service-category-head p {
+  color: var(--muted);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.service-grid .card p {
+  margin-bottom: 0;
+}
+
+.service-related {
+  margin: 24px 0 0;
+}
